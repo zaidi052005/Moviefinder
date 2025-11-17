@@ -1,0 +1,49 @@
+/* Container for all movie cards */
+.movie-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* space between each card */
+  justify-content: center; /* center the cards in each row */
+  padding: 16px; /* optional padding around the container */
+}
+
+/* Individual movie card */
+.movie-card {
+  text-align: center;
+  width: 150px; /* fixed width for all cards */
+  flex-shrink: 0; /* prevent shrinking */
+}
+
+.app {
+  display: flex;
+  flex-direction: column;  /* stack input on top of movie container */
+  align-items: center;     /* horizontally center everything */
+  margin-top: 20px;
+}
+
+.app-input {
+  margin-bottom: 20px;
+  width: 300px;           /* fixed width */
+  max-width: 90%;         /* optional: responsive on small screens */
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  box-sizing: border-box; /* ensures padding doesn’t increase width */
+}
+
+
+/* Movie poster image */
+.movie-card img {
+  width: 150px;
+  height: 225px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px; /* space between image and title */
+}
+
+body {
+  background-color: black;
+  color: white;
+  margin: 0;
+  font-family: sans-serif;
+}
